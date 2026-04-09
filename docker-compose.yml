@@ -1,0 +1,10 @@
+services:
+  v1:
+    build: ./v1
+    ports:
+      - "8000:8000"
+
+  v2:
+    build: ./v2
+    ports:
+      - "8001:8001"
